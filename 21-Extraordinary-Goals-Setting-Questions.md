@@ -58,5 +58,5 @@ It's important to remember that goals should inspire you, not become a source of
 - **Values Alignment**: Discover techniques for aligning your personal goals with your core values.
 
 Download:-
-[668c0f2e47ca8_21-Questions-to-Extraordinary-Goal-Setting_NEW.docx]
+**21 Questions to Extraordinary Goal Setting**
 (https://github.com/user-attachments/files/17191182/668c0f2e47ca8_21-Questions-to-Extraordinary-Goal-Setting_NEW.docx)

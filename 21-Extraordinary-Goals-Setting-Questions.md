@@ -57,6 +57,6 @@ It's important to remember that goals should inspire you, not become a source of
 - **SMART Goals**: Learn more about the SMART framework and how it can support your goal-setting process.
 - **Values Alignment**: Discover techniques for aligning your personal goals with your core values.
 
-Downlaod:-
+Download:-
 [668c0f2e47ca8_21-Questions-to-Extraordinary-Goal-Setting_NEW.docx]
 (https://github.com/user-attachments/files/17191182/668c0f2e47ca8_21-Questions-to-Extraordinary-Goal-Setting_NEW.docx)

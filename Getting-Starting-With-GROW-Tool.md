@@ -88,3 +88,6 @@ _______________________________________________________________
 
 4. **Adapt and Evolve:** Be flexible and willing to adapt your plan as circumstances change. The GROW Model is a dynamic tool that should evolve with you.
 
+Download Free Printable Here:-
+(https://github.com/user-attachments/files/17286557/Grow.Tool.2.pdf)
+

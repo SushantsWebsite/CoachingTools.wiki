@@ -126,4 +126,6 @@ The Wheel of Life is a versatile, easy-to-use tool that provides a snapshot of l
 - **Life Coaching Techniques**
 - **Holistic Well-Being Models**
 
-Would you like to include diagrams or references for further reading?
+FREE PRINTABLE WHEEL OF LIFE COACHING TOOL
+![Health and fitness (2)](https://github.com/user-attachments/assets/ab76bbe0-c5d2-4a04-9eea-4737bbd265e7)
+

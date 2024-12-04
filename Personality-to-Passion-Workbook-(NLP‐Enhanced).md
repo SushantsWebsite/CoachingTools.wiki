@@ -22,7 +22,7 @@ In this section, we’ll explore the **Big Five Personality Traits**. Each trait
 - **NLP Exercise: Anchoring Success**  
   **Step 1**: Close your eyes and think of a time when you felt highly productive and accomplished in your passion.  
   **Step 2**: Notice the feelings and the state you were in when you achieved that success.  
-  **Step 3**: Gently press your thumb and forefinger together while anchoring those positive feelings.  
+  **Step 3**: Gently press your thumb and forefinger together (SILVA METHOD) while anchoring those positive feelings.  
   **Step 4**: Next time you engage in your passion, use this anchor to bring that feeling of productivity and control.
 
 ---
